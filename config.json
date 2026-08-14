@@ -1,0 +1,30 @@
+{
+  "product": "Camera-based queue & service-time analytics for QSR",
+  "market": "Singapore",
+  "target_brands": ["McDonald's", "KFC", "Burger King", "Popeyes", "Jollibee", "Subway", "Shake Shack"],
+  "scoring": {
+    "weights": {
+      "queue_signal": 0.35,
+      "footfall_venue": 0.20,
+      "operator_scale": 0.15,
+      "review_volume": 0.15,
+      "hours": 0.10,
+      "camera_infra": 0.05
+    },
+    "qualify_threshold": 60
+  },
+  "queue_strength_map": { "strong": 1.0, "moderate": 0.6, "weak": 0.3, "none": 0.0 },
+  "venue_value_map": {
+    "airport": 1.0,
+    "mrt_interchange": 0.85,
+    "mall": 0.8,
+    "cbd": 0.7,
+    "tourist_belt": 0.7,
+    "heartland": 0.4,
+    "other": 0.3
+  },
+  "hours_map": { "24h": 1.0, "late": 0.6, "standard": 0.0 },
+  "operator_scale_thresholds": [[100, 1.0], [50, 0.8], [20, 0.6], [5, 0.4], [0, 0.2]],
+  "review_volume_saturation": 3000,
+  "dedup": { "window_days": 30 }
+}

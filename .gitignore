@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Local agent/editor config
+.claude/settings.local.json
+
+# Generated pipeline outputs (regenerate by running the tools)
+outlets.json
+prospects.csv
+prospects.xlsx

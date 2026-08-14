@@ -1,0 +1,19 @@
+# Stage 2 (scoring) — deterministic, no network
+openpyxl>=3.1
+
+# Stage 1 (LangChain scraper) — provider-agnostic via init_chat_model
+langchain>=0.3                # provides langchain.chat_models.init_chat_model
+langchain-core>=0.3
+langchain-community>=0.3      # WebBaseLoader + DuckDuckGo/Tavily search wrappers
+beautifulsoup4>=4.12          # WebBaseLoader HTML parsing
+duckduckgo-search>=6.0        # keyless search backend (some builds use `ddgs` instead)
+
+# Install ONE (or more) LLM provider integration for the model you pick via LLM_MODEL:
+# langchain-anthropic>=0.3       # claude-*
+# langchain-openai>=0.2          # gpt-*, o*
+# langchain-google-genai>=2.0    # gemini-*
+# langchain-ollama>=0.2          # local models, no API key
+# ...any other langchain-* chat integration supported by init_chat_model
+
+# optional: set TAVILY_API_KEY for a higher-quality search backend
+# langchain-tavily>=0.1
